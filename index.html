@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪线滑雪社 · 滑雪出行清单与雪场地图｜成人百科导航</title><meta name="description" content="出发前清点滑雪装备，查雪场、风雪预报和火车票。另设成人百科独立入口，仅限成年人。">
+<meta property="og:title" content="雪线滑雪社 · 滑雪出行清单与雪场地图"><meta property="og:description" content="出发前清点滑雪装备，查雪场、风雪预报和火车票。另设成人百科独立入口，仅限成年人。"><meta property="og:image" content="./poster.png">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font:16px/1.65 Arial,"Microsoft YaHei","PingFang SC",sans-serif;background:var(--paper);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+button,input{font:inherit;cursor:pointer;color:inherit}
+button{background:none;border:0;padding:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+img{display:block;width:100%}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.25}
+h2{font-size:clamp(24px,2.1vw,34px)}
+.wrap{width:min(89%,1280px);margin-inline:auto}
+header,nav,.brand,.primary,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{min-height:84px;gap:12px}
+nav{gap:clamp(20px,3vw,52px);font-size:15px;font-weight:bold}
+.brand{font-size:22px;font-weight:900;gap:10px}
+.brand svg{width:42px;height:42px}
+.primary{gap:10px;padding:10px 20px;font-weight:700}
+.primary small{font:700 12px Arial;border:1px solid;border-radius:4px;padding:2px 4px}
+.out{width:17px;height:17px;flex:none}
+footer{padding-block:26px;border-top:1px solid;font-size:14px;gap:12px;flex-wrap:wrap}
+footer a{font-weight:bold}
+section{min-width:0}
+.resource{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.resource b{display:block;font-size:17px}
+.resource span{font-size:14px}
+button:hover{filter:brightness(.92)}
+@media(max-width:760px){.wrap{width:90%}
+header{min-height:70px}
+.brand{font-size:18px;gap:5px}
+.brand svg{width:32px;height:32px}
+.primary{padding:9px 11px;gap:6px;font-size:14px}
+nav>a:not(.primary){display:none}
+.primary .out{display:none}
+footer{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+}
+
+:root{--paper:#f7f8f6;--ink:#103961;--line:#afc6d8}
+.primary{color:white;background:var(--ink);border-radius:6px}
+.hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(465px,40vw,760px);background:#fbefdc;overflow:hidden}
+.hero img{position:absolute;inset:0;z-index:-1;height:100%;object-fit:cover;object-position:65% center}
+.hero h1{font-size:clamp(56px,6.1vw,112px);font-weight:1000;line-height:1.1;letter-spacing:-.055em;transform:skew(-7deg);width:fit-content;margin:20px 0 24px}
+.edition{font-size:15px;font-style:italic;font-weight:900;letter-spacing:.08em;display:flex;gap:12px;align-items:center}
+.edition:before{content:"";width:42px;height:16px;transform:skew(-28deg);background:repeating-linear-gradient(90deg,#dc3925 0 9px,transparent 9px 14px)}
+.hero p{font-size:clamp(16px,1.35vw,21px);font-weight:bold}
+.go{display:inline-flex;align-items:center;gap:26px;background:#c6311f;color:white;border-radius:6px;padding:14px 24px;margin-top:30px;font-weight:bold}
+.go svg{width:21px}
+.tools{display:grid;grid-template-columns:1.15fr 1fr;gap:7%;padding-block:60px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.row button{font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.progress{display:flex;align-items:center;gap:16px;margin-block:20px;font-weight:bold}
+progress{flex:1;min-width:0;height:9px;border:0;accent-color:#dc3925}
+progress::-webkit-progress-bar{background:#d5e8f1}
+progress::-webkit-progress-value{background:#dc3925}
+.pack{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{display:flex;align-items:center;gap:12px;padding:15px;background:#e6eff5;border-radius:6px;font-weight:bold;cursor:pointer}
+label:has(:checked){background:#d2e5ee;text-decoration:line-through}
+input{width:20px;height:20px;margin:0;accent-color:#103961}
+#routes h2{margin-bottom:14px}
+#routes .resource b{font-size:18px}
+.resource span{color:#3c5877}
+.resource b{color:var(--ink)}
+.hint{margin-top:20px;font-size:14px;color:#436184}
+footer{border-color:var(--line)}
+
+@media(min-width:761px) and (max-width:1080px){.hero img{object-position:73% center}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fbeedb 0%,#fbeedbe6 30%,transparent 61%)}
+.tools{gap:5%}
+}
+
+@media(max-width:760px){.hero{display:flex;flex-direction:column-reverse;min-height:0;align-items:stretch;background:#fbefdc}
+.hero img{position:static;aspect-ratio:1.45;height:auto;object-position:right}
+.hero .wrap{padding:30px 0 8px}
+.hero h1{font-size:clamp(32px,10.6vw,65px);margin:13px 0}
+.hero br{display:none}
+.hero .go{padding:11px 18px;margin-top:18px}
+.edition{font-size:13px}
+.hero img{mask-image:linear-gradient(transparent,#000 22%)}
+.tools{grid-template-columns:1fr;gap:40px;padding-block:36px}
+.pack{gap:7px}
+label{font-size:15px;padding:13px 10px;gap:9px}
+}
+
+</style></head><body>
+<header class="wrap" id="home"><a class="brand" href="#home"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#103961" d="M0 39 19 7l5 9-13 23zm16 0L32 11l16 28H37l-5-10-6 10z"/><circle fill="#dc3925" cx="36" cy="7" r="5"/></svg>雪线滑雪社</a><nav aria-label="主导航"><a href="#gear">装备清单</a><a href="#routes">雪场地图</a><a class="primary" target="_blank" rel="noopener noreferrer" href="https://chengrenbaike.com/">成人百科 <small>18+</small><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a></nav></header>
+<main><section class="hero"><img src="poster.png" alt="雪山缆车下，穿红色雪服的滑雪者侧身转弯，扬起白雪"><div class="wrap"><div class="edition" lang="en">Snowline Ski Club</div><h1>这个冬天<br>去滑雪</h1><p>查雪况、看路线，收拾好你的雪包。</p><a class="go" href="#gear">开始打包 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></a></div></section>
+<div class="wrap tools"><section id="gear"><div class="row"><h2>出发前的装备清单</h2><button id="reset">清空勾选</button></div><div class="progress"><progress value="0" max="8" aria-label="打包进度"></progress><span aria-live="polite" id="count">0 / 8</span></div><div class="pack"><label><input type="checkbox">头盔</label><label><input type="checkbox">雪镜</label><label><input type="checkbox">滑雪手套</label><label><input type="checkbox">雪服雪裤</label><label><input type="checkbox">速干内衣</label><label><input type="checkbox">滑雪袜</label><label><input type="checkbox">雪鞋</label><label><input type="checkbox">雪板</label></div><p class="hint">打算租装备？确认好雪场提供的尺码后，也可以勾掉相应项目。</p></section><section id="routes"><h2>雪场与出行</h2><a class="resource" target="_blank" rel="noopener noreferrer" href="https://opensnow.com/"><span><b>OpenSnow</b>查找雪场和降雪预报</span><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a>
+<a class="resource" target="_blank" rel="noopener noreferrer" href="https://www.windy.com/"><span><b>Windy 风场地图</b>切换风速、气温和积雪图层</span><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a>
+<a class="resource" target="_blank" rel="noopener noreferrer" href="https://www.amap.com/"><span><b>高德地图</b>搜雪场位置，估算从车站出发的车程</span><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a>
+<a class="resource" target="_blank" rel="noopener noreferrer" href="https://www.12306.cn/"><span><b>铁路 12306</b>查询列车时刻与余票</span><svg class="out" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 16 16 4M4 4H16V16"/></svg></a></section></div></main>
+<footer class="wrap"><span>雪线滑雪社　Snowline Ski Club</span><a href="#home">回到顶部 ↑</a></footer>
+<script>
+const boxes=[...document.querySelectorAll('input')];
+function update(){
+ const count=boxes.filter(b=>b.checked).length;
+ document.querySelector('progress').value=count;
+ document.querySelector('#count').textContent=count+' / 8'+(count===8?' · 已备齐':'');
+ try{localStorage.setItem('snowline-dec12',JSON.stringify(boxes.map(b=>b.checked)))}catch{}
+}
+try{const saved=JSON.parse(localStorage.getItem('snowline-dec12'));boxes.forEach((b,i)=>b.checked=!!saved?.[i])}catch{}
+boxes.forEach(b=>b.onchange=update);
+document.querySelector('#reset').onclick=()=>{boxes.forEach(b=>b.checked=false);update()};
+update()
+</script></body></html>
